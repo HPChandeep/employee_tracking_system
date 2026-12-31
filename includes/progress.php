@@ -12,7 +12,7 @@ function progress(int $uid): void {
     $t = $days[date('Y-m-d')]; $net = $t['active'] - $t['rest'];
     $max = max(1, ...array_map(fn($r) => max($r['active'], $r['rest']), array_values($days)));
     // Summary numbers, then one pair of bars per day
-    echo '<section><h2>Daily progress</h2><dl>';
+    echo '<section><h2>Daily progress</h2>' . '<dl>';
     echo '<div><dt>Worked today</dt><dd>' . hm($t['active']) . '</dd></div>';
     echo '<div><dt>Rest today</dt><dd>' . hm($t['rest']) . '</dd></div>';
     echo '<div><dt>Earned</dt><dd>' . money($t['active']) . '</dd></div>';

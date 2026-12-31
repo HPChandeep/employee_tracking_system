@@ -70,6 +70,6 @@ if ($super) {
 
 // Go back to the same page, or to the list after deleting a person
 $back = basename($_SERVER['SCRIPT_NAME']) . (empty($_SERVER['QUERY_STRING']) ? '' : '?' . $_SERVER['QUERY_STRING']);
-if ($a === 'fire') $back = 'employees.php';
+if ($a === 'fire' && basename($_SERVER['SCRIPT_NAME']) !== 'department.php') $back = 'employees.php';
 if ($a === 'remove') $back = 'admins.php';
 go("admin/$back");
