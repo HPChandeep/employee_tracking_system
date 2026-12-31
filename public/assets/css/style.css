@@ -1,4 +1,4 @@
-/* Colours: brand green and gold, plus supporting colours */
+
 :root{--g:#0b2f25;--g2:#14604a;--y:#f0c75e;--teal:#0f7c6c;--blue:#1f6f9f;--red:#b83b3b;--orange:#a85a12;--purple:#6a4c93;--bg:#eef5f1;--line:#dbe8e2}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--g)}
@@ -37,7 +37,7 @@ button[name=status]{opacity:.65}button[name=status].on{opacity:1;box-shadow:0 0 
 details[open]{flex-basis:100%}
 .chip{background:var(--g);color:var(--y);padding:8px 16px}
 .flash{background:#fff3cd;border-left:6px solid var(--y);border-radius:10px;padding:12px 16px}
-.login{max-width:400px;margin:30px auto;text-align:center}.login img{width:130px;border-radius:20px}
+.login{max-width:400px;margin:30px auto;text-align:center}.login img{display:block;width:130px;margin:0 auto 18px;border-radius:20px}
 
 /* Progress numbers and chart */
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
